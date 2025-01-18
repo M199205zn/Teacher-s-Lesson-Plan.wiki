@@ -1,4 +1,5 @@
 ### **Interactive Discussion: Securing Personal Devices and Online Accounts**
+### **(This is what the Teacher is going to tell to the students)**
 
 1. **Introduction:**  
    Begin the class with an open-ended question to engage students:  
