@@ -1,4 +1,4 @@
-### **(Teacher's Script)
+### **(Teacher's Script)**
 
 Teaching **manual encryption** can be a great way for students to understand the fundamentals of how encryption works, as it allows them to directly engage with the encryption process. You can teach manual encryption using simple encryption methods such as **Caesar Cipher** or **Vigenère Cipher**, which are easy to understand and perform by hand.
 
