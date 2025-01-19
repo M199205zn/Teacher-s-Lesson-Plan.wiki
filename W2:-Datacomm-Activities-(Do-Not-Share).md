@@ -34,7 +34,7 @@
 
 ---
 
-#### **Activity 2: Case Study**
+#### **Case Study**
 - **Scenario**: A company wants to set up a VLAN to separate employee and guest traffic.  
 - **Task**:
   1. Design a VLAN configuration.
@@ -54,11 +54,5 @@ Objective: Students will create a diagram for a LAN in a school setup, including
 - Sketch the physical connections.
 - Label each device (e.g., PC1, Switch, Printer).
 - Identify the connection type (wired or wireless).
----
-### **Case Study**
-Scenario: A company wants to set up a VLAN to separate employee and guest traffic.
-- Task:
-- Design a VLAN configuration.
-- Explain its benefits (e.g., security, bandwidth management).
 
 
