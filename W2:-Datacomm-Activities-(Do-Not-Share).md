@@ -33,6 +33,14 @@
 - **Output**: A comparative table.
 
 ---
+--
+#### **Activity 2: Case Study**
+- **Scenario**: A company wants to set up a VLAN to separate employee and guest traffic.  
+- **Task**:
+  1. Design a VLAN configuration.
+  2. Explain its benefits (e.g., security, bandwidth management).
+
+---
 
 ### **5: To be discussed the next day**
 1. Research the role of VLANs in modern networks and provide an example of their use.
@@ -52,3 +60,5 @@ Scenario: A company wants to set up a VLAN to separate employee and guest traffi
 - Task:
 - Design a VLAN configuration.
 - Explain its benefits (e.g., security, bandwidth management).
+
+
