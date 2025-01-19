@@ -75,3 +75,12 @@ This diagram illustrates a **Basic Wired Local Area Network (LAN)**, showcasing 
 [Smartphone]  )))         |
 [Printer]     ))))      [Server]
 ```
+---
+### **VLAN**
+
+```plaintext
+[PC1 - VLAN 1] ---- [Switch] ---- [Router] ---- [Internet]
+[PC2 - VLAN 1]        |         |
+[PC3 - VLAN 2]       [Server]
+[PC4 - VLAN 2]
+```
