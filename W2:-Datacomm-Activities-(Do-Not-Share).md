@@ -34,14 +34,6 @@
 
 ---
 
-#### **Case Study**
-- **Scenario**: A company wants to set up a VLAN to separate employee and guest traffic.  
-- **Task**:
-  1. Design a VLAN configuration.
-  2. Explain its benefits (e.g., security, bandwidth management).
-
----
-
 ### **5: To be discussed the next day**
 1. Research the role of VLANs in modern networks and provide an example of their use.
 2. Create a diagram illustrating a simple network with a router, switch, and two PCs connected via Ethernet.
@@ -54,5 +46,10 @@ Objective: Students will create a diagram for a LAN in a school setup, including
 - Sketch the physical connections.
 - Label each device (e.g., PC1, Switch, Printer).
 - Identify the connection type (wired or wireless).
-
+---
+#### **Case Study**
+- **Scenario**: A company wants to set up a VLAN to separate employee and guest traffic.  
+- **Task**:
+  1. Design a VLAN configuration.
+  2. Explain its benefits (e.g., security, bandwidth management).
 
