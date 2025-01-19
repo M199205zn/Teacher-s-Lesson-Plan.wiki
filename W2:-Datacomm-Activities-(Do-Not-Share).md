@@ -37,3 +37,18 @@
 ### **5: To be discussed the next day**
 1. Research the role of VLANs in modern networks and provide an example of their use.
 2. Create a diagram illustrating a simple network with a router, switch, and two PCs connected via Ethernet.
+---
+### **Laboratory Activity**
+---
+### **Diagram Creation**
+Objective: Students will create a diagram for a LAN in a school setup, including components like computers, servers, printers, and a router.
+- Instructions:
+- Sketch the physical connections.
+- Label each device (e.g., PC1, Switch, Printer).
+- Identify the connection type (wired or wireless).
+---
+### **Case Study**
+Scenario: A company wants to set up a VLAN to separate employee and guest traffic.
+- Task:
+- Design a VLAN configuration.
+- Explain its benefits (e.g., security, bandwidth management).
