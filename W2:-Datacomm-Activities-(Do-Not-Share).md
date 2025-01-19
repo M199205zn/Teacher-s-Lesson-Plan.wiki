@@ -33,7 +33,7 @@
 - **Output**: A comparative table.
 
 ---
---
+
 #### **Activity 2: Case Study**
 - **Scenario**: A company wants to set up a VLAN to separate employee and guest traffic.  
 - **Task**:
